@@ -1,0 +1,12 @@
+body{
+    background: #f5f7fb;
+    font-family: Arial;
+}
+
+.card{
+    border-radius: 15px;
+}
+
+h1{
+    color: #111;
+}
